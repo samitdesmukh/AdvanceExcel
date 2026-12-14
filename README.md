@@ -149,22 +149,22 @@ flowchart TD
 
 ### E-Commerce Analytics Dashboard
 
-![Dashboard]<img width="1366" height="768" alt="Dashboard" src="https://github.com/user-attachments/assets/f2b2da34-1538-442e-8bb3-9fd2159ab30a" />
+[Dashboard]<img width="1366" height="768" alt="Dashboard" src="https://github.com/user-attachments/assets/f2b2da34-1538-442e-8bb3-9fd2159ab30a" />
 
 
 ### Pivot Table Analysis
 
-![Pivot Analysis]<img width="1366" height="768" alt="Pivot_Analysis" src="https://github.com/user-attachments/assets/d2a78944-ab78-49b8-88ed-eaa3f8290593" />
+[Pivot Analysis]<img width="1366" height="768" alt="Pivot_Analysis" src="https://github.com/user-attachments/assets/d2a78944-ab78-49b8-88ed-eaa3f8290593" />
 
 
 ### AI-Powered Chatbot
 
-![AI Chatbot]<img width="1366" height="768" alt="AI_Chatbot" src="https://github.com/user-attachments/assets/b91eb865-51b6-4b78-8105-653914509de2" />
+[AI Chatbot]<img width="1366" height="768" alt="AI_Chatbot" src="https://github.com/user-attachments/assets/b91eb865-51b6-4b78-8105-653914509de2" />
 
 
 ### Automated Chat History
 
-![Chat History]<img width="1366" height="768" alt="Chat_History" src="https://github.com/user-attachments/assets/2a343540-3429-46da-b194-8aa8ade8afdc" />
+[Chat History]<img width="1366" height="768" alt="Chat_History" src="https://github.com/user-attachments/assets/2a343540-3429-46da-b194-8aa8ade8afdc" />
 
 
 ## Sample Business Questions
@@ -318,14 +318,10 @@ Through this project, I gained practical experience in:
 
 ## Author
 
-**Anuskha Maity**
+**SAMIT KUMAR DESMUKH**
 
-M.Tech in Artificial Intelligence
-
-Interested in Data Analytics, Data Science,
-Business Intelligence and Artificial Intelligence.
-
-GitHub: https://github.com/Anuskha-Maity
+MCA 
+GitHub: [https://github.com/samitdesmukh](https://github.com/samitdesmukh/AdvanceExcel)
 
 ---
 
